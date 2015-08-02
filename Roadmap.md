@@ -8,16 +8,16 @@ We've seen equipment and vehicles become more sophisticated and charging network
 With that in mind, OCM needs to look at the information we currently capture and maintain and look forward to how we think it should be organised and managed in the future.
 
 For a given location we currently (Mid-2015) store the following information:
-
-	* Address Details
-	* Latitude/Longitude
+ 
+	* Address Details (Location Title, Address, Latitude & Longitude, Access Comments)
 	* A single associated Network Operator ID
 	* Number of Bays/Stations
 	* A single associated Data Provider (usually Open Charge Map but info may be imported from an external source)
 	* A Data Provider Reference (if imported)
 Equipment Details:
 
-
+The proposed changes will be:
+	* 
 Operator Equipment Sets, versioned preset equipment types
 
 Related Operators
